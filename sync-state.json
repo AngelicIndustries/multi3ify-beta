@@ -1,7 +1,7 @@
 {
   "metadataRepository": "PrismLauncher/meta-launcher",
-  "metadataCommit": "8cb3698fe7c5cb0e66a4e465e7ed890cdd86c9cb",
-  "fjordMetadataCommit": "fdf4869c836d03afce681ed16c7c2408435765c1",
+  "metadataCommit": "dbc2fa4e255f905baa88b5bd1ebb612b65f05ef8",
+  "fjordMetadataCommit": "93ba13c24eea887f881f2232ad53b7d48c2934fb",
   "lwjgl3ifyVersions": [
     "3.1.1",
     "3.1.0",
